@@ -1,0 +1,17 @@
+hardware:
+  accelerator: "gpu"
+  devices: 1                  
+  precision: "16-mixed"       # Leverages A100 Tensor Cores flawlessly
+
+training:
+  batch_size: 64              # Scaled up from 8/16 to fill A100 VRAM
+  learning_rate: 0.00005
+  max_epochs: 10              # Let's run a full 10-epoch convergence test
+  max_text_length: 97
+
+model:
+  image_encoder: "vit_b_16"
+  text_encoder: "dmis-lab/biobert-v1.1"
+  feature_dim: 768
+  num_attention_heads: 8
+  dropout_rate: 0.1

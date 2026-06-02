@@ -1,0 +1,9 @@
+*.ckpt
+*.pth
+*.tar.gz
+lightning_logs/
+data/
+__pycache__/
+*.pyc
+.env
+models/.env
